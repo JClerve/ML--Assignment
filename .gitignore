@@ -1,0 +1,63 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Node / frontend
+node_modules/
+.next/
+dist/
+coverage/
+
+# ML / data artifacts
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+checkpoints/
+runs/
+wandb/
+mlruns/
+
+# Large/local data outputs
+data/
+outputs/
